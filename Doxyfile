@@ -1,0 +1,26 @@
+PROJECT_NAME           = "OrbisNet SDK"
+PROJECT_BRIEF          = "Build extensions and title service configs for OrbisNet"
+
+INPUT                  = Docs Include
+FILE_PATTERNS          = *.h *.md
+RECURSIVE              = YES
+USE_MDFILE_AS_MAINPAGE = Docs/MainPage.md
+STRIP_FROM_PATH        = Include
+STRIP_FROM_INC_PATH    = Include
+
+OUTPUT_DIRECTORY       = build
+GENERATE_HTML          = YES
+GENERATE_LATEX         = NO
+GENERATE_TREEVIEW      = YES
+
+EXTRACT_ALL            = YES
+EXCLUDE_SYMBOLS        = *Impl
+SORT_MEMBER_DOCS       = NO
+WARN_AS_ERROR          = FAIL_ON_WARNINGS
+
+MACRO_EXPANSION        = YES
+EXPAND_ONLY_PREDEF     = YES
+PREDEFINED             = ORBISNET_API:= \
+                         ORBISNET_CLASS:= \
+                         ORBISNET_EXTENSION_EXPORT:= \
+                         __attribute__(x):=
